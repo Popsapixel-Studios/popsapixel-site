@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Popsapixel Studios</title>
+<meta name="description" content="Popsapixel Studios LLC — an independent game studio in Monroe, Michigan, rebuilding games that stopped working.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500&family=Silkscreen&display=swap">
+<style>
+/* Layout: single narrow column, three bands — identity, current work, business details. */
+:root{
+  --bg:#0A0D13;
+  --surface:#111722;
+  --fg:#E9EEF6;
+  --muted:#8995A9;
+  --red:#E33B33;
+  --blue:#4A8BD8;
+  --line:rgba(233,238,246,.10);
+  --display:'Chakra Petch',system-ui,-apple-system,sans-serif;
+  --body:'Inter',system-ui,-apple-system,sans-serif;
+  --pixel:'Silkscreen',ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--bg);
+  color:var(--fg);
+  font-family:var(--body);
+  font-size:16px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  background-image:
+    linear-gradient(rgba(74,139,216,.035) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(74,139,216,.035) 1px,transparent 1px);
+  background-size:24px 24px;
+}
+.wrap{
+  max-width:680px;
+  margin:0 auto;
+  padding-left:max(24px,env(safe-area-inset-left,0px));
+  padding-right:max(24px,env(safe-area-inset-right,0px));
+  padding-block:clamp(56px,12vw,104px) 64px;
+}
+.mark{width:84px;height:auto;display:block;margin-bottom:28px;image-rendering:pixelated}
+h1{
+  font-family:var(--display);
+  font-weight:700;
+  font-size:clamp(2rem,7vw,2.9rem);
+  line-height:1.05;
+  letter-spacing:-.015em;
+  margin:0 0 20px;
+  text-wrap:balance;
+}
+h1 .pops{color:var(--fg)}
+h1 .pixel{color:var(--red)}
+.lede{
+  font-size:clamp(1.05rem,2.6vw,1.2rem);
+  color:var(--fg);
+  margin:0 0 20px;
+  max-width:34em;
+}
+p{margin:0 0 18px;max-width:38em;color:var(--muted)}
+p.body{color:var(--fg);opacity:.9}
+.rule{display:flex;gap:4px;margin:48px 0 40px}
+.rule i{width:10px;height:10px;display:block}
+.rule i:nth-child(3n+1){background:var(--red)}
+.rule i:nth-child(3n+2){background:var(--fg);opacity:.85}
+.rule i:nth-child(3n+3){background:var(--blue)}
+.rule i:nth-child(n+8){opacity:.28}
+.rule i:nth-child(n+12){opacity:.12}
+.label{
+  font-family:var(--pixel);
+  font-size:.62rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--blue);
+  margin:0 0 14px;
+  display:block;
+}
+h2{
+  font-family:var(--display);
+  font-weight:600;
+  font-size:clamp(1.3rem,4vw,1.6rem);
+  letter-spacing:-.01em;
+  margin:0 0 14px;
+  text-wrap:balance;
+}
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-left:3px solid var(--red);
+  padding:28px 26px 24px;
+  margin-bottom:14px;
+}
+.card p:last-of-type{margin-bottom:0}
+.credit{
+  font-size:.82rem;
+  color:var(--muted);
+  border-top:1px solid var(--line);
+  margin-top:22px;
+  padding-top:16px;
+}
+a{color:var(--blue);text-decoration:none;border-bottom:1px solid rgba(74,139,216,.4)}
+a:hover{border-bottom-color:var(--blue)}
+a:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}
+.site{
+  font-family:var(--display);
+  font-weight:600;
+  font-size:1rem;
+  display:inline-block;
+  margin-top:4px;
+}
+address{
+  font-style:normal;
+  color:var(--fg);
+  opacity:.9;
+  line-height:1.8;
+}
+address .name{font-family:var(--display);font-weight:600;opacity:1}
+footer{
+  margin-top:56px;
+  padding-top:22px;
+  border-top:1px solid var(--line);
+  font-size:.78rem;
+  color:var(--muted);
+}
+@media (prefers-reduced-motion:no-preference){
+  a{transition:border-color .15s ease}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <img class="mark" src="logo.png" alt="" onerror="this.remove()">
+
+  <h1><span class="pops">Popsapixel</span> <span class="pixel">Studios</span></h1>
+
+  <p class="lede">An independent game studio in Monroe, Michigan.</p>
+
+  <p class="body">We rebuild games that stopped working — titles pulled from the stores, abandoned by the studios that made them, or left behind by a decade of hardware they were never written for. Licensed from the original developers, rebuilt from the ground up, and returned to platforms people actually use.</p>
+
+  <div class="rule" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div>
+
+  <span class="label">In development</span>
+  <div class="card">
+    <h2>Tower Raiders Resurrected</h2>
+    <p class="body">A complete rebuild of the Tower Raiders tower defense series, originally released on Android between 2010 and 2012 and unplayable on modern devices for over a decade. Both games, all three bonus campaigns, 63 missions, 44 trophies — new engine, new artwork, the same game underneath.</p>
+    <p class="body">Coming to Steam in early 2027.</p>
+    <a class="site" href="https://towerraidersresurrected.com">towerraidersresurrected.com</a>
+    <p class="credit">Based on the Tower Raiders series by Gianormous Games LLC. Used under license.</p>
+  </div>
+
+  <div class="rule" aria-hidden="true">
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div>
+
+  <span class="label">Contact</span>
+  <address>
+    <span class="name">Popsapixel Studios LLC</span><br>
+    2145 N Telegraph Rd, PMB 1051<br>
+    Monroe, MI 48162<br>
+    United States<br>
+    <a href="mailto:support@popsapixel.com">support@popsapixel.com</a>
+  </address>
+
+  <footer>
+    &copy; 2026 Popsapixel Studios LLC. All rights reserved.
+  </footer>
+
+</div>
+</body>
+</html>
